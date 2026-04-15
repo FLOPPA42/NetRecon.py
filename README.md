@@ -98,9 +98,11 @@ Esta herramienta fue desarrollada con fines de **aprendizaje, auditoría autoriz
 
 ## 👤 Autor
 
-**mrcats420**  
-Técnico en Conectividad y Redes | Automatización de infraestructura  
-📍 Chile
+**Jairo Leiva**  
+Ingeniero en Conectividad y Redes | Automatización de Infraestructura  
+🎓 Especialización en herramientas de diagnóstico, reconocimiento de red y scripting  
+📍 Chile  
+[![GitHub](https://img.shields.io/badge/GitHub-FLOPPA42-181717?logo=github)](https://github.com/FLOPPA42)
 
 ---
 
