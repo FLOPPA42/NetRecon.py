@@ -98,7 +98,7 @@ Esta herramienta fue desarrollada con fines de **aprendizaje, auditoría autoriz
 
 ## 👤 Autor
 
-**Jairo Leiva**  
+**Anon**  
 Ingeniero en Conectividad y Redes | Automatización de Infraestructura  
 🎓 Especialización en herramientas de diagnóstico, reconocimiento de red y scripting  
 📍 Chile  
